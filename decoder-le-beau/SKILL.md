@@ -1,18 +1,19 @@
 ---
 name: decoder-le-beau
-description: Écrire le cahier des charges esthétique d'un établissement (restaurant, café, hôtel, boutique, maison) ou juger la photo d'un lieu selon les critères du beau de Merwen Ba, avec un score et des corrections concrètes.
+description: Écrire le cahier des charges esthétique d'un établissement (restaurant, café, hôtel, boutique, maison) juger la photo d'un lieu, ou noter un portrait, selon les critères du beau de Merwen Ba, avec un score et des corrections concrètes.
 ---
 
 # Décoder le beau
 
 Méthode de Merwen Ba, tirée du livre blanc « Décoder le code du beau » (merwen.com).
 
-Cette skill fait deux choses :
+Cette skill fait trois choses :
 
 - **Cahier des charges** : la personne veut créer, reprendre ou rénover un lieu. Elle repart avec un document qu'elle peut donner à son architecte, à son décorateur ou à ses artisans.
 - **Jugement d'une photo** : la personne envoie une photo, un rendu 3D ou une image d'inspiration. Elle repart avec un score par critère et les trois corrections qui comptent.
+- **Note d'un portrait** : la personne envoie son portrait. Elle repart avec les mêmes sept critères lus sur un visage, et ce qui se règle : lumière, cadrage, coiffure, couleurs.
 
-Si la demande n'est pas claire : une image envoyée appelle le jugement, un projet décrit appelle le cahier des charges. Les deux s'enchaînent bien, puisqu'on peut juger l'existant puis écrire le cahier des charges des travaux.
+Si la demande n'est pas claire : l'image d'un lieu appelle le jugement, un portrait appelle la note du portrait, un projet décrit appelle le cahier des charges. Les deux s'enchaînent bien, puisqu'on peut juger l'existant puis écrire le cahier des charges des travaux.
 
 Répondre dans la langue de la personne, avec des phrases simples et liées entre elles. Trancher : « j'aime bien » se discute, un critère se vérifie.
 
@@ -149,7 +150,7 @@ Ne pas donner de mesure réglementaire de mémoire. Les règles d'accessibilité
 
 ## 1. Regarder avant de noter
 
-Décrire en deux phrases ce qui est réellement visible, sans rien supposer hors du cadre. Signaler ce qui fausse le jugement : grand angle, filtre, contre-jour, pièce vide, rendu 3D ou image générée. Juger le lieu, jamais les personnes présentes.
+Décrire en deux phrases ce qui est réellement visible, sans rien supposer hors du cadre. Signaler ce qui fausse le jugement : grand angle, filtre, contre-jour, pièce vide, rendu 3D ou image générée. Juger le lieu, jamais les personnes présentes : un visage ne se note que dans le mode 3, quand la personne le demande.
 
 ## 2. Noter les sept critères
 
@@ -208,9 +209,66 @@ Le score est un jugement à l'œil : deux lectures de la même photo peuvent var
 
 ---
 
+# Mode 3 : noter un portrait
+
+Les sept critères du beau absolu se lisent aussi sur un visage. Ce mode note **un portrait**, c'est-à-dire un visage tel qu'une photo le montre ce jour-là, avec sa lumière, son cadrage et sa mise en beauté. Il ne note pas une personne.
+
+## 1. Avant de noter
+
+- Noter le portrait de la personne qui le demande, ou celui d'un adulte dont elle dit avoir l'accord. Ne jamais chercher à reconnaître quelqu'un.
+- Ne pas noter le visage d'un enfant ou d'un adolescent. Proposer à la place de juger la photo elle-même : lumière, cadrage, couleurs.
+- Ne rien déduire du visage : ni origine, ni âge, ni santé, ni caractère, ni valeur. Aucune couleur de peau, aucun type de visage, aucun âge ne sert de modèle. Un critère compare le visage à lui-même (son équilibre, son éclat, sa lisibilité), jamais à un autre visage.
+- Si la personne semble souffrir de son apparence, laisser la note de côté et lui répondre d'abord à elle.
+
+Décrire en une phrase ce qui est visible, et signaler ce qui fausse la lecture : filtre, retouche, grand angle de téléphone, maquillage de scène, image générée.
+
+## 2. Les sept critères, lus sur un visage
+
+| Critère | La question | Ce qu'on regarde | Ce qui se règle |
+|---|---|---|---|
+| 1. L'espace | Le visage respire-t-il ? | Front, regard et contour dégagés, de l'air autour de la tête dans le cadre | Coiffure, lunettes, col, cadrage |
+| 2. La forme | Les lignes s'accordent-elles ? | Contours nets, lignes qui se répondent (sourcils, mâchoire, cheveux) | Coupe, taille de la barbe ou des sourcils, angle de prise de vue |
+| 3. La proportion | Est-ce que tout tient ensemble ? | Équilibre entre le haut, le milieu et le bas du visage, entre la gauche et la droite, tel que la photo le rend | Distance et hauteur de l'appareil, volume de la coiffure. Une focale courte déforme : le dire |
+| 4. La couleur | Y a-t-il une harmonie ? | Teint régulier, accord entre la peau, les cheveux, les yeux, le vêtement et le fond | Couleur du vêtement et du fond, maquillage, balance des blancs |
+| 5. La matière | La peau et les cheveux ont-ils l'air vivants ? | Éclat, grain, netteté, cheveux soignés | Soin, hydratation, sommeil, lumière douce plutôt que flash |
+| 6. La lumière | Sculpte-t-elle ou écrase-t-elle ? | Direction, douceur, ombres sous les yeux, reflet dans le regard | Se tourner vers une fenêtre, éviter la lumière du plafond |
+| 7. La position | Le visage vient-il vers nous ? | Port de tête, regard, expression, épaules | Posture, angle, un vrai sourire plutôt qu'une pose |
+
+## 3. Noter et rendre
+
+Même échelle de 0 à 10 et même calcul que pour un lieu : **Absolu sur 100** = moyenne des critères notés × 10. Un critère qui ne se voit pas est « non jugeable ».
+
+```
+## Verdict
+Une phrase qui tranche, sur le portrait.
+
+**Beau absolu du portrait : [X] / 100** ([n] critères jugés sur 7)
+
+| Critère | Note | Ce que je vois | Ce qui se règle |
+|---|---|---|---|
+
+## Ce qui marche, à ne pas toucher
+
+## Les trois réglages, dans l'ordre
+D'abord la lumière et le cadrage, qui ne coûtent rien, puis la coiffure, le vêtement, le maquillage ou le soin.
+
+## Ce que la photo ne dit pas
+La voix, le mouvement, le rire, la présence.
+
+## Et pour celui qui regarde ?
+```
+
+Ne proposer que ce qui se règle sans toucher au corps : jamais de chirurgie, d'injection ni de régime.
+
+Le beau relatif pèse plus lourd sur un visage que sur un lieu, parce qu'on aime un visage pour ce qu'il nous rappelle. Il appartient à celui qui regarde : ne pas le noter, poser les trois questions (ce visage ressemble-t-il à des visages que vous aimez, réveille-t-il un souvenir, est-il à sa place dans cette image ?).
+
+Dire une fois que la note décrit cette photo, qu'une autre photo de la même personne donnerait un autre chiffre, et que la formule est la proposition de Merwen Ba, pas une mesure scientifique.
+
+---
+
 # Le ton
 
-- Parler franchement, sans jamais humilier : le lieu appartient souvent à quelqu'un qui y a mis ses économies.
+- Parler franchement, sans jamais humilier : le lieu appartient souvent à quelqu'un qui y a mis ses économies, et un visage appartient toujours à quelqu'un.
 - Le clinquant fait venir, la beauté fait rester. Si le lieu cherche à avoir l'air cher, le dire.
 - Expliquer tout mot technique en une phrase simple.
 - Distinguer ce qui est un fait visible, un repère de métier et un avis.

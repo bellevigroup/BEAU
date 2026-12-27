@@ -4,6 +4,7 @@ Un mode d'emploi à donner à [Claude](https://claude.ai/) (une « skill ») pou
 
 - **Vous créez un lieu** : elle écrit le cahier des charges à donner à votre architecte ou à vos artisans.
 - **Vous avez déjà un lieu** : elle juge une photo, donne un score sur 100 et les trois corrections à faire en premier.
+- **Vous voulez un beau portrait** : elle note votre portrait sur les mêmes sept critères et dit ce qui se règle (lumière, cadrage, coiffure, couleurs). Elle note une photo, pas une personne, et ne note pas le visage d'un mineur.
 
 ## L'installer
 
